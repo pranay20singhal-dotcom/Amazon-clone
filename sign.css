@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+.container {
+    place-items: center;
+}
+.nav-logo {
+    height: 50px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}   
+
+.logo {
+    background-image: url("Amazon logo.png");
+    background-size: cover;
+    height: 55px;
+    width: 145px;
+    color: black;
+   
+    
+}
+
+.signin-box {
+    height: 346px;
+    width: 350px;
+    border: 0.5px solid #cccccc;
+    border-radius: 10px;
+    display: block;
+   
+    margin-left: 501px;
+    margin-right: 500px;
+    margin-top: 15px;
+    padding: 22px;
+}
+
+h1 {
+    width: 296px;
+    height: 32px;
+    font-size: 20px;
+    font-weight: 100;
+    padding-bottom: 8px;
+    margin-bottom: 4px;
+}
+
+p {
+    width: 296px;
+    height: 20px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.text {
+    width: 294px;
+    height: 31px;
+}
+
+.Enter {
+    width: 100%;
+    height: 100%;
+    border-radius: 4px;
+    border: 1px solid gray;
+    margin-top: 1px;
+}
+
+.text:active {
+    border: 3.5px solid aqua;
+    border-radius: 4px;
+}
+
+button {
+    height: 31px;
+    width: 294px;
+    background-color: rgb(255, 217, 0);
+    border: none;
+    border-radius: 25px;
+    padding: 1px 6px;
+    margin-top: 15px;
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: rgba(255, 217, 0, 0.856);
+}
+.privacy {
+    font-size: 0.82rem;
+    font-weight: 100;
+    height: 32px;
+    width: 296px;
+    margin-top: 16px;
+    margin-bottom: 14px ;
+
+}
+
+a {
+    color: #2162a1;
+}
+
+l {
+    font-size: 0.89rem;
+    color: #2162a1;
+    cursor: pointer;
+}
+
+.box2 {
+    height: 60px;
+    width: 296px;
+    border-top: 0.5px solid #cccccc;
+    margin-top: 22px;
+
+    
+}
+
+mm {
+    font-size: 0.89rem;
+    color: #2162a1;
+    line-height: 3px;
+    margin-top: 14px;
+}
+
+.p {
+    margin-top: 18px;
+    font-size: 0.89rem;
+    font-weight: 600;
+}
+
+/* footer */
+
+.foot-panel {
+    height: 40px;
+    border-top: 2px solid #cccccc;
+    margin-top: 50px;
+}
+
+.conditions {
+    color: #2162a1;
+    font-size: 0.66rem;
+    text-align: center;
+    padding-top: 30px;
+}
+
+m {
+    font-size: 12px;
+    padding-left: 20px;
+}
+
+.copyright {
+    color: #565959;
+    font-size: 0.8rem;
+    text-align: center;
+    padding-bottom: 30px;
+    padding-top: 5px;
+    margin-top: 12px
+}
+
